@@ -4,13 +4,10 @@
   "description": "",
   "main": "loadtest.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "[ ! -f .env ] || { set -a; . ./.env; set +a; }; k6 run loadtest.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "dotenv": "^17.2.3"
-  }
+  "type": "commonjs"
 }
